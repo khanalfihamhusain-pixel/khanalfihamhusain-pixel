@@ -1,16 +1,26 @@
-## Hi there 👋
+## Hi, I'm Alfiham khan 👋
 
-<!--
-**khanalfihamhusain-pixel/khanalfihamhusain-pixel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About Me 
+-Diploma in Computer Science(Student)💻.
+-Learning Cyber Security.
+-Learning Linux, Python and Networking.
+-TryHackMe Learner.
+-Future Security Researcher.
 
-Here are some ideas to get you started:
+##Currently Learning
+-Linux.
+-Python.
+-Networking.
+-Ethical Hacking.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+##Tools
+-Kali Linux.
+-VS Code.
+-Git & GitHub.
+-Wireshark.
+
+##Goals for 2026
+-Improve Python Skills.
+-Complete TryHackMe Paths.
+-Build Cyber Security Projects.
+-Grow my GitHub Portfolio.
